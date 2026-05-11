@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": "3",
+  "method": "tools/call",
+  "params": {
+    "name": "generate_consent_safety_passport",
+    "arguments": {
+      "patient_context": "Synthetic 67-year-old male from Prompt Opinion FHIR Observation.",
+      "procedure": "total knee replacement",
+      "laterality": "missing",
+      "consent_text": "I consent to total knee replacement surgery. I understand that the risks include infection, bleeding, and anesthesia complications. I have had the opportunity to ask questions.",
+      "fhir_context": {
+        "source": "Prompt Opinion synthetic patient record",
+        "resource": "Observation",
+        "field": "Observation.valueString",
+        "access_mode": "read-only",
+        "patient_record_updates": "none"
+      }
+    }
+  }
+}

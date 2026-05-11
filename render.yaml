@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: consent-safety-passport-mcp
+    env: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
